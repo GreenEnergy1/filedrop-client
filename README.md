@@ -16,7 +16,7 @@ It is intentionally a **discovery launcher**, not a file-transfer engine or an e
 
 - Discover FileDrop servers on the local network using mDNS/DNS-SD.
 - Display each server's friendly name, stable ID, and address.
-- Check server availability through the shared \`/healthz\` endpoint.
+- Check server availability through the shared `/healthz` endpoint.
 - Open a selected server's web interface in the default system browser.
 - Package the Electron app for Windows, macOS, and Linux.
 
@@ -33,10 +33,10 @@ It is intentionally a **discovery launcher**, not a file-transfer engine or an e
 
 From the repository root:
 
-\`\`\`sh
+```sh
 npm install
 npm start
-\`\`\`
+```
 
 Launch the app and press **Scan** to search the current LAN. Firewalls, guest Wi-Fi, VPNs, VLANs, or client isolation may block multicast discovery. A server can still be reachable by address even when it does not appear in the scan.
 
@@ -44,17 +44,17 @@ Launch the app and press **Scan** to search the current LAN. Firewalls, guest Wi
 
 Run packaging on the target operating system; cross-building is not guaranteed.
 
-\`\`\`sh
+```sh
 npm run dist:win
 npm run dist:mac
 npm run dist:linux
-\`\`\`
+```
 
-Build artifacts are written to \`dist/\`. macOS signing and notarization are not configured yet.
+Build artifacts are written to `dist/`. macOS signing and notarization are not configured yet.
 
 ### Continuous integration
 
-GitHub Actions builds Windows, macOS, and Linux packages independently on native runners for pushes to \`main\`/\`master\`, pull requests, version tags (\`v*\`), and manual runs. Download build outputs from the workflow run's **Artifacts** section. Artifacts are retained for 14 days.
+GitHub Actions builds Windows, macOS, and Linux packages independently on native runners for pushes to `main`/`master`, pull requests, version tags (`v*`), and manual runs. Download build outputs from the workflow run's **Artifacts** section. Artifacts are retained for 14 days.
 
 These are unsigned development builds. macOS signing and notarization are not configured.
 
@@ -90,3 +90,7 @@ This repository contains the Electron desktop discovery client only. The server-
 - [FileDrop server](https://github.com/GreenEnergy1/filedrop)
 - [FileDrop BitTorrent Server](https://github.com/GreenEnergy1/filedrop-bittorrent-server)
 - [Ecosystem architecture](https://github.com/GreenEnergy1/filedrop/blob/main/docs/ecosystem-architecture.md)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the software in accordance with its terms.
