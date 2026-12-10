@@ -40,3 +40,7 @@ GitHub Actions builds each package on a native OS runner, installs via `npm ci`,
 - `/healthz` is availability-only, not capability negotiation or authentication.
 - Verify TXT metadata and health response compatibility with both server implementations through end-to-end tests.
 - A successful all-platform workflow run is needed before claiming CI packaging is verified.
+
+## Shared protocol specification
+
+The same compatibility contract is maintained in [protocol.md](protocol.md). It documents both server implementations and distinguishes source-level compatibility from end-to-end testing.
