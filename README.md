@@ -26,3 +26,7 @@ npm run dist:linux
 ```
 
 Build artifacts are written to `dist/`. Build each platform on its native operating system; cross-building is not guaranteed. macOS signing and notarization are not configured yet.\n\n## Continuous integration\n\nGitHub Actions builds the Windows installer, macOS disk image, and Linux AppImage independently on native runners for pushes to `main`/`master`, pull requests, version tags (`v*`), and manual runs. Download the resulting packages from the workflow run's **Artifacts** section. Artifacts are retained for 14 days. These are unsigned development builds; macOS signing and notarization are not configured.
+
+## Server compatibility protocol
+
+See [docs/protocol.md](docs/protocol.md) for the shared mDNS/DNS-SD metadata, health-check contract, browser handoff, regular and BitTorrent server compatibility, and integration-test checklist.
